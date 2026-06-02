@@ -23,7 +23,7 @@ A production-grade Python FastAPI backend that sends **hourly WhatsApp messages*
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Jino-X/tamilnadu-news-bot.git
 cd tamilnadu-news-bot
 ```
 
@@ -169,10 +169,6 @@ APP_ENV=production
 DATABASE_URL=postgresql+asyncpg://user:pass@host/dbname
 SECRET_KEY=<secure-random-string>
 ```
-
-## 📝 License
-
-MIT License
 
 ## 🤝 Contributing
 
